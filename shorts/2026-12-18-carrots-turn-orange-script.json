@@ -1,0 +1,28 @@
+{
+  "title": "Can Eating Too Many Carrots Turn You Orange?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.22,
+  "music": "bed",
+  "sources": [
+    "Cleveland Clinic, 'Carotenemia: What To Know About Orange Hands and Feet' (https://health.clevelandclinic.org/carotenemia): too much beta-carotene in the blood turns skin yellow-orange, most visible on palms and soles; temporary and harmless; the body converts beta-carotene to vitamin A only up to a limit and the leftovers circulate in the blood; about 20-50 mg beta-carotene per day for a few weeks is needed; does not affect the whites of the eyes, unlike jaundice",
+    "Cleveland Clinic, 'Can eating too many carrots turn your skin orange?' (https://health.clevelandclinic.org/can-eating-too-many-carrots-turn-your-skin-orange): one medium carrot has about 4 mg of beta-carotene, so roughly 5-10 carrots a day reaches the 20-50 mg range",
+    "Sansone & Sansone, 'Carrot man: a case of excessive beta-carotene ingestion', Int J Eat Disord 2012;45(6):816-8 (https://pubmed.ncbi.nlm.nih.gov/22431270/): patient ate 6-7 pounds of carrots per week; hypercarotenemia, constipation, raised liver enzymes and possible vitamin A toxicity; liver enzymes normalized within 1 month after stopping",
+    "Rite Aid health library, 'Hypercarotenemia' (https://riteaid.com/health/hypercarotenemia): almost always harmless, skin color returns to normal after cutting back"
+  ],
+  "lines": [
+    { "text": "Wait, don't scroll, I think this is important for you.", "caps": "WAIT, *DON'T SCROLL | THIS IS *IMPORTANT | FOR *YOU" },
+    { "text": "Also, subscribe for more important videos, please.", "caps": "ALSO, *SUBSCRIBE | FOR MORE *IMPORTANT | VIDEOS, *PLEASE" },
+    { "text": "Let's look what's in the video.", "caps": "LET'S *LOOK | WHAT'S IN THE *VIDEO" },
+    { "text": "Can eating too many carrots really turn you orange?", "caps": "CAN TOO MANY *CARROTS | REALLY TURN YOU *ORANGE?" },
+    { "text": "Yes, because carrots are packed with beta-carotene, an orange pigment,", "caps": "YES, *PACKED | WITH BETA-*CAROTENE | AN ORANGE *PIGMENT" },
+    { "text": "and your body can only turn so much of it into vitamin A.", "caps": "YOUR BODY *CAN ONLY | TURN SO *MUCH | INTO VITAMIN *A" },
+    { "text": "Eat five to ten carrots a day for weeks, and your palms turn orange.", "caps": "5 TO 10 *CARROTS | A DAY FOR *WEEKS | YOUR *PALMS | TURN *ORANGE" },
+    { "text": "It's called carotenemia, it's harmless, and it fades once you stop.", "caps": "IT'S CALLED *CAROTENEMIA | IT'S *HARMLESS | IT *FADES | ONCE YOU *STOP" },
+    { "text": "But six pounds a week gave one man raised liver enzymes.", "caps": "BUT *SIX POUNDS | A WEEK GAVE *ONE MAN | RAISED *LIVER | *ENZYMES" },
+    { "text": "Subscribe to this channel, otherwise you will miss important videos for your life,", "caps": "*SUBSCRIBE | TO THIS *CHANNEL | OR YOU'LL *MISS | IMPORTANT *VIDEOS" },
+    { "text": "and too many carrots would turn you orange.", "caps": "AND TOO MANY *CARROTS | WOULD TURN YOU *ORANGE" }
+  ]
+}
