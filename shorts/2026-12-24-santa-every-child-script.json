@@ -1,0 +1,26 @@
+{
+ "title": "Can Santa Visit Every Child Without Burning Up? #shorts",
+ "voice": "am_michael", "speed": 1.12, "lead": 0.55, "outro": 0.5, "gap": 0.16, "music": "bed",
+ "sources": [
+  "University of Exeter 2016 via ScienceDaily: about 700 million children, about 31 hours using time zones, about 10 million km/h. https://sciencedaily.com/releases/2016/12/161214115137.htm",
+  "Dr Steve Barrett, University of Liverpool, Science of Santa: under 1% of light speed breaks no physics law; air compression would heat the sleigh like a meteor. https://www.liverpool.ac.uk/~sdb/Talks/Science-Santa-DLC.pdf",
+  "Environmental meteor reference: meteors enter at about 10-40 km/s (10 million km/h is about 2,800 km/s, dozens of times faster). https://enviropedia.org.uk/Atmosphere/Meteors.php",
+  "Light speed 299,792 km/s: 2,778 km/s is about 0.93%."
+ ],
+ "lines": [
+  {"text":"Wait, don't scroll, I think this is important for you.","caps":"*WAIT, | DON'T *SCROLL | I *THINK | THIS IS *IMPORTANT | FOR *YOU"},
+  {"text":"Also, subscribe for more important videos, please.","caps":"ALSO, *SUBSCRIBE | FOR MORE *IMPORTANT | VIDEOS, *PLEASE"},
+  {"text":"Let's look what's in the video.","caps":"LET'S *LOOK | WHAT'S IN | THE *VIDEO"},
+  {"text":"Can Santa really visit every child in one night?","caps":"CAN *SANTA | REALLY *VISIT | EVERY *CHILD | IN ONE *NIGHT?"},
+  {"text":"Time zones give him about thirty one hours","caps":"TIME *ZONES | GIVE HIM | ABOUT *31 | *HOURS"},
+  {"text":"to reach around seven hundred million kids.","caps":"TO *REACH | AROUND *700 | MILLION *KIDS"},
+  {"text":"So his sleigh needs ten million kilometers an hour.","caps":"SO HIS *SLEIGH | NEEDS *10 | MILLION *KM | AN *HOUR"},
+  {"text":"That's dozens of times faster than a shooting star,","caps":"THAT'S *DOZENS | OF TIMES *FASTER | THAN A *SHOOTING | *STAR"},
+  {"text":"so the air would burn him up.","caps":"SO THE *AIR | WOULD *BURN | HIM *UP"},
+  {"text":"But here's the twist, physics actually allows that speed.","caps":"BUT HERE'S | THE *TWIST | *PHYSICS | ACTUALLY *ALLOWS | THAT *SPEED"},
+  {"text":"It's under one percent of light speed.","caps":"IT'S *UNDER | ONE *PERCENT | OF *LIGHT SPEED"},
+  {"text":"Only the air says no.","caps":"ONLY THE *AIR | SAYS *NO"},
+  {"text":"Subscribe to this channel, otherwise you will miss important videos for your life,","caps":"*SUBSCRIBE | TO THIS *CHANNEL | OTHERWISE *YOU | WILL *MISS | IMPORTANT *VIDEOS | FOR YOUR *LIFE"},
+  {"text":"and Santa's sleigh would burn you up.","caps":"AND *SANTA'S | SLEIGH WOULD | *BURN YOU UP"}
+ ]
+}
