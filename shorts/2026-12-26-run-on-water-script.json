@@ -1,0 +1,25 @@
+{
+ "title": "Can You Actually Run on Water? #shorts",
+ "voice": "am_michael", "speed": 1.12, "lead": 0.55, "outro": 0.6, "gap": 0.16, "music": "bed",
+ "sources": [
+  "Minetti et al. 2012, PLoS ONE 'Humans Running in Place on Water at Simulated Reduced Gravity': basilisk lizards run on water; humans would need to slap at more than 30 m/s (over 108 km/h) using about 15 times available muscle power; with small fins and a harness simulating lunar (or lower) gravity, people ran in place on water. https://pmc.ncbi.nlm.nih.gov/articles/PMC3399875/",
+  "Physics World: basilisk slap, stroke and recovery; an air cavity forms above the foot, which is pulled out before water rushes in; too heavy to be held by surface tension. https://physicsworld.com/a/could-athletes-mimic-basilisk-lizards-and-turn-water-running-into-an-olympic-sport/"
+ ],
+ "lines": [
+  {"text":"Wait, don't scroll, I think this is important for you.","caps":"*WAIT, | DON'T *SCROLL | I *THINK | THIS IS *IMPORTANT | FOR *YOU"},
+  {"text":"Also, subscribe for more important videos, please.","caps":"ALSO, *SUBSCRIBE | FOR MORE *IMPORTANT | VIDEOS, *PLEASE"},
+  {"text":"Let's look what's in the video.","caps":"LET'S *LOOK | WHAT'S IN | THE *VIDEO"},
+  {"text":"Can you actually run on water?","caps":"CAN YOU | ACTUALLY *RUN | ON *WATER?"},
+  {"text":"Well, a basilisk lizard does it,","caps":"WELL, A | *BASILISK | LIZARD *DOES IT"},
+  {"text":"by slapping the surface so fast","caps":"BY *SLAPPING | THE *SURFACE | SO *FAST"},
+  {"text":"that it pulls its foot out before the water closes in.","caps":"THAT IT *PULLS | ITS *FOOT OUT | BEFORE THE | *WATER | CLOSES *IN"},
+  {"text":"But you're way too heavy.","caps":"BUT *YOU'RE | WAY TOO *HEAVY"},
+  {"text":"Your feet would need to slap at over a hundred kilometers an hour,","caps":"YOUR *FEET | WOULD NEED | TO *SLAP | AT OVER | *100 KM | AN *HOUR"},
+  {"text":"with about fifteen times more muscle power than you have.","caps":"WITH ABOUT | *15 TIMES | MORE *MUSCLE | POWER THAN | *YOU HAVE"},
+  {"text":"But here's the twist.","caps":"BUT HERE'S | THE *TWIST"},
+  {"text":"With a harness faking Moon gravity, people wearing small flippers","caps":"WITH A *HARNESS | FAKING *MOON | *GRAVITY, | PEOPLE WEARING | SMALL *FLIPPERS"},
+  {"text":"really did run in place on water.","caps":"REALLY DID | *RUN IN PLACE | ON *WATER"},
+  {"text":"Subscribe to this channel, otherwise you will miss important videos for your life,","caps":"*SUBSCRIBE | TO THIS *CHANNEL | OTHERWISE *YOU | WILL *MISS | IMPORTANT *VIDEOS | FOR YOUR *LIFE"},
+  {"text":"and water would swallow you.","caps":"AND *WATER | WOULD *SWALLOW | *YOU"}
+ ]
+}
