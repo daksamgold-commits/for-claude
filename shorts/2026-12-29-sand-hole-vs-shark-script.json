@@ -1,0 +1,26 @@
+{
+  "title": "Can a Beach Hole Be Deadlier Than a Shark? #shorts",
+  "voice": "am_michael", "speed": 1.12, "lead": 0.58, "outro": 0.6, "gap": 0.14, "music": "bed",
+  "sources": [
+    "CBS News 2007, 'Sand more dangerous than sharks, docs say' (US 1990-2006: 16 sand hole/tunnel deaths vs 12 fatal shark attacks, Maron et al., NEJM letter): https://www.cbsnews.com/news/sand-more-dangerous-than-sharks-docs-say",
+    "Florida Museum of Natural History, shark attack vs sand hole collapse fatalities, US 1990-2006 (16 vs 11): https://www.flmnh.ufl.edu/fish/sharks/attacks/relarisksand.htm",
+    "FIU News / The Conversation 2024 (dry sand loses surface tension; weight on the edge triggers collapse; about 90 lb per cubic foot; clear mouth and chest; never deeper than knee height of the shortest person): https://news.fiu.edu/2024/dig-safely-when-building-sandcastles-and-tunnels-this-summer-collapsing-sand-holes-can-cause-suffocation-and-even-death",
+    "PBS NewsHour, 'Digging in the sand can be deadly' (rescuers' weight can collapse more sand into the hole; heavy sand prevents breathing): https://www.pbs.org/newshour/nation/digging-in-the-sand-can-be-deadly-no-really"
+  ],
+  "lines": [
+    { "text": "Wait, don't scroll, I think this is important for you.", "caps": "*WAIT! | DON'T *SCROLL | THIS IS *IMPORTANT | FOR *YOU" },
+    { "text": "Also, subscribe for more important videos, please.", "caps": "ALSO, *SUBSCRIBE | FOR *MORE | IMPORTANT *VIDEOS" },
+    { "text": "Let's look what's in the video.", "caps": "LET'S *LOOK | WHAT'S *INSIDE" },
+    { "text": "Can a hole at the beach be deadlier than a shark?", "caps": "CAN A *HOLE | AT THE *BEACH | BE *DEADLIER | THAN A *SHARK?" },
+    { "text": "From nineteen ninety to two thousand six,", "caps": "FROM *1990 | TO *2006" },
+    { "text": "sand holes killed more Americans than sharks did.", "caps": "SAND *HOLES | KILLED *MORE | THAN *SHARKS" },
+    { "text": "When the sand dries, or someone steps on the edge,", "caps": "SAND *DRIES | OR SOMEONE *STEPS | ON THE *EDGE" },
+    { "text": "the walls can suddenly cave in.", "caps": "THE *WALLS | *CAVE IN" },
+    { "text": "A single cubic foot weighs about ninety pounds,", "caps": "ONE CUBIC *FOOT | ABOUT *90 LBS" },
+    { "text": "so your chest can't move to breathe.", "caps": "YOUR *CHEST | CAN'T *BREATHE" },
+    { "text": "The twist? Rushing in to help can dump even more sand on top.", "caps": "THE *TWIST? | RUSHING *IN | DUMPS *MORE | SAND ON *TOP" },
+    { "text": "So call for help, stay off the edge, and uncover their face and chest.", "caps": "CALL FOR *HELP | STAY OFF THE *EDGE | UNCOVER THE *FACE | AND *CHEST" },
+    { "text": "And never dig deeper than your knees.", "caps": "NEVER *DIG | DEEPER THAN | YOUR *KNEES" },
+    { "text": "Subscribe to this channel, otherwise you will miss important videos for your life, and sand would bury you.", "caps": "*SUBSCRIBE | OR YOU'LL *MISS | IMPORTANT *VIDEOS | FOR YOUR *LIFE | AND *SAND | WOULD *BURY YOU" }
+  ]
+}
