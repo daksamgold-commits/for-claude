@@ -1,0 +1,24 @@
+{
+ "title": "Could You Actually Outrun a T. Rex? #shorts",
+ "voice": "am_michael", "speed": 1.1, "lead": 0.62, "outro": 0.5, "gap": 0.18, "music": "bed",
+ "sources": [
+  "Sellers et al. 2017, PeerJ 5:e3420, 'Investigating the running abilities of Tyrannosaurus rex using stress-constrained multibody dynamic analysis' (running loads exceed safe bone stress; model body mass 7,207 kg): https://pmc.ncbi.nlm.nih.gov/articles/PMC5518979/",
+  "University of Manchester, 'Tyrannosaurus rex couldn't run says new research' (2017): https://www.manchester.ac.uk/about/news/tyrannosaurus-rex-couldnt-run-says-new-research/",
+  "National Geographic, 'Actually, You Could Have Outrun a T. rex' (about 12 mph): https://www.nationalgeographic.com/science/article/tyrannosaur-trex-running-speed",
+  "Popular Science, 'You might be able to outrun a T. rex, but only in a sprint' (fit sprinters beat it, short term): https://www.popsci.com/?p=140545"
+ ],
+ "lines": [
+  {"text": "Wait, don't scroll, I think this is important for you.", "caps": "*WAIT, | DON'T *SCROLL, | I THINK *THIS | IS *IMPORTANT | FOR *YOU"},
+  {"text": "Also, subscribe for more important videos, please.", "caps": "ALSO, *SUBSCRIBE | FOR *MORE | IMPORTANT *VIDEOS, | *PLEASE"},
+  {"text": "Let's look what's in the video.", "caps": "LET'S *LOOK | WHAT'S IN | THE *VIDEO"},
+  {"text": "Could you actually outrun a T-Rex?", "caps": "COULD *YOU | ACTUALLY *OUTRUN | A *T-REX?"},
+  {"text": "It weighed around seven tons,", "caps": "IT *WEIGHED | AROUND 7 *TONS"},
+  {"text": "so computer models say a real run could snap its leg bones.", "caps": "COMPUTER *MODELS | SAY A REAL *RUN | COULD *SNAP | ITS LEG *BONES"},
+  {"text": "So it probably just power walked, around twelve miles an hour.", "caps": "IT *PROBABLY | POWER *WALKED, | AROUND 12 *MPH"},
+  {"text": "A fit adult can sprint faster than that.", "caps": "A FIT *ADULT | CAN *SPRINT | *FASTER"},
+  {"text": "The twist? Only for a short burst.", "caps": "THE *TWIST? | ONLY FOR A | SHORT *BURST"},
+  {"text": "Slow down, and it keeps coming.", "caps": "SLOW *DOWN, | AND IT | KEEPS *COMING"},
+  {"text": "Subscribe to this channel, otherwise you will miss important videos for your life,", "caps": "*SUBSCRIBE | TO THIS *CHANNEL, | OTHERWISE | YOU WILL *MISS | IMPORTANT *VIDEOS | FOR YOUR *LIFE,"},
+  {"text": "and a T-Rex would catch you.", "caps": "AND A *T-REX | WOULD *CATCH | *YOU"}
+ ]
+}
