@@ -1,0 +1,24 @@
+{
+ "title": "Can a Champagne Cork Blind You? #shorts",
+ "voice": "am_michael", "speed": 1.1, "lead": 0.62, "outro": 0.6, "gap": 0.18, "music": "bed",
+ "sources": [
+  "American Academy of Ophthalmology, 'Uncork with Care' (up to 90 psi, more than a typical car tire; cork about 50 mph; chill to 45F or colder; don't shake; hold cork and twist the bottle): https://aao.org/newsroom/news-releases/detail/ophthalmologists-warn-flying-champagne-corks-cause",
+  "American Academy of Ophthalmology, champagne cork eye injuries (warm bottles, rupture, retinal detachment, lost vision): https://aao.org/eye-health/drugs/injuries-champagne",
+  "epocrates, 'Cheers not tears: ocular trauma due to champagne corks' (bottle to eye in under 0.05 s, too fast to blink): https://www.epocrates.com/online/article/cheers-not-tears-ocular-trauma-due-to-champagne-corks"
+ ],
+ "lines": [
+  {"text": "Wait, don't scroll, I think this is important for you.", "caps": "*WAIT, | DON'T *SCROLL, | I THINK *THIS | IS *IMPORTANT | FOR *YOU"},
+  {"text": "Also, subscribe for more important videos, please.", "caps": "ALSO, *SUBSCRIBE | FOR *MORE | IMPORTANT *VIDEOS, | *PLEASE"},
+  {"text": "Let's look what's in the video.", "caps": "LET'S *LOOK | WHAT'S IN | THE *VIDEO"},
+  {"text": "Can a champagne cork actually blind you?", "caps": "CAN A *CHAMPAGNE | CORK ACTUALLY | *BLIND YOU?"},
+  {"text": "The pressure inside can reach ninety pounds per square inch,", "caps": "THE *PRESSURE | INSIDE CAN | REACH *90 | POUNDS PER | SQUARE *INCH"},
+  {"text": "which is more than a car tire.", "caps": "WHICH IS *MORE | THAN A CAR *TIRE"},
+  {"text": "That can fire the cork at about fifty miles an hour,", "caps": "THAT CAN *FIRE | THE *CORK | AT ABOUT | *50 MPH"},
+  {"text": "and up close, it can hit your eye before you blink.", "caps": "AND UP *CLOSE, | IT CAN HIT | YOUR *EYE | BEFORE YOU *BLINK"},
+  {"text": "The twist? A warm bottle is far more likely to pop by surprise.", "caps": "THE *TWIST? | A *WARM BOTTLE | IS FAR *MORE | LIKELY TO *POP"},
+  {"text": "So chill it, and never shake it.", "caps": "SO *CHILL IT, | AND *NEVER | SHAKE IT"},
+  {"text": "Point it away from people, hold the cork, and twist the bottle.", "caps": "POINT IT *AWAY | FROM *PEOPLE, | HOLD THE *CORK, | AND *TWIST | THE *BOTTLE"},
+  {"text": "Subscribe to this channel, otherwise you will miss important videos for your life,", "caps": "*SUBSCRIBE | TO THIS *CHANNEL, | OTHERWISE | YOU WILL *MISS | IMPORTANT *VIDEOS | FOR YOUR *LIFE,"},
+  {"text": "and a flying cork would hit you.", "caps": "AND A FLYING | *CORK | WOULD *HIT | *YOU"}
+ ]
+}
