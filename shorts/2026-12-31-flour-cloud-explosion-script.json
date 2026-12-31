@@ -1,0 +1,23 @@
+{
+ "title": "Can a Cloud of Flour Really Explode? #shorts",
+ "voice": "am_michael", "speed": 1.14, "lead": 0.62, "outro": 0.6, "gap": 0.16, "music": "bed",
+ "sources": [
+  "OSHA Safety and Health Information Bulletin, Combustible Dust in Industry (a dust explosion needs fuel, ignition, oxygen, dispersion and confinement): https://www.osha.gov/publications/shib073105",
+  "OSHA combustible dust poster (flour, sugar, spice dust and powdered milk are combustible dusts): https://www.osha.gov/sites/default/files/publications/combustibledustposter.pdf",
+  "Minnesota Historical Society / Mill City Museum (May 1878 flour dust explosion at the Washburn A Mill, Minneapolis, 18 deaths): https://www.mnhs.org/millcity/learn/history/building"
+ ],
+ "lines": [
+  {"text": "Wait, don't scroll, I think this is important for you.", "caps": "*WAIT, | DON'T *SCROLL, | I THINK *THIS | IS *IMPORTANT | FOR *YOU"},
+  {"text": "Also, subscribe for more important videos, please.", "caps": "ALSO, *SUBSCRIBE | FOR *MORE | IMPORTANT *VIDEOS, | *PLEASE"},
+  {"text": "Let's look what's in the video.", "caps": "LET'S *LOOK | WHAT'S IN | THE *VIDEO"},
+  {"text": "Can a cloud of flour really explode?", "caps": "CAN A *CLOUD | OF *FLOUR | REALLY *EXPLODE?"},
+  {"text": "A pile of flour hardly burns,", "caps": "A *PILE | OF FLOUR | HARDLY *BURNS"},
+  {"text": "but in the air, every tiny grain is surrounded by oxygen.", "caps": "BUT IN | THE *AIR, | EVERY TINY | *GRAIN | IS SURROUNDED | BY *OXYGEN"},
+  {"text": "Add a spark in a closed room, and fire races from grain to grain.", "caps": "ADD A *SPARK | IN A *CLOSED | ROOM, | AND *FIRE | RACES FROM | *GRAIN | TO GRAIN"},
+  {"text": "In eighteen seventy eight, flour dust blew up a giant mill, killing eighteen people.", "caps": "IN *1878, | FLOUR *DUST | BLEW UP | A GIANT *MILL, | KILLING *18 | PEOPLE"},
+  {"text": "The twist? Sugar, spices, and powdered milk can do it too.", "caps": "THE *TWIST? | *SUGAR, | *SPICES, | AND POWDERED | *MILK | CAN DO IT *TOO"},
+  {"text": "So never puff flour near a flame.", "caps": "SO *NEVER | PUFF *FLOUR | NEAR A *FLAME"},
+  {"text": "Subscribe to this channel, otherwise you will miss important videos for your life,", "caps": "*SUBSCRIBE | TO THIS *CHANNEL, | OTHERWISE | YOU WILL *MISS | IMPORTANT *VIDEOS | FOR YOUR *LIFE,"},
+  {"text": "and a flour cloud would blast you.", "caps": "AND A *FLOUR | CLOUD | WOULD *BLAST | *YOU"}
+ ]
+}
